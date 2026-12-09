@@ -1,0 +1,66 @@
+Device: LG 34GX90SA-WB.AMILMSN
+Product family: LG GX90SA / 34-inch OLED monitor
+Panel: OLED, 34-inch class
+SoC: Realtek RTD2885P (KID24UA1)
+CPU: 4x ARM Cortex-A73 (ARMv8-A), 1.8 GHz max, 540 MHz min, r1p0
+CPU architecture: aarch64 kernel, 32-bit ARM userspace
+GPU: ARM Mali-G57, 1 core, r0p1
+Kernel: Linux 5.4.96-223.29.1.oeta.kid24u.oled.1
+OS: webOS 9.1.1
+Software version: 9.00.69
+Boot version: 9.00.69
+Memory: 1,756,200 kB (~1.72 GiB) RAM, 599 MiB swap
+Storage: 15,634,268,160 bytes eMMC (30,535,680 sectors)
+Display: 34-inch OLED, 3440x1440 (21:9), 240 Hz, HDR, VRR capable
+Panel size: 800 x 330 mm
+Display link: DisplayPort; host 3440x1440@240.09 Hz; device DPRX 240.21 Hz
+UI framebuffer: 1920x1608 (1920x804p-64), UI plane only
+Tuner: none (tunerless monitor)
+Region group: 4
+Broadcast region: DVB
+Wi-Fi: wlan0, 802.11ax capable, DHCP
+Bluetooth: supported
+Wired Ethernet: not present in this configuration
+
+Partitions:
+  mmcblk0        15.6 GB   whole eMMC
+  mmcblk0p6      20 MiB    boot/parameter
+  mmcblk0p7      20 MiB    boot/parameter
+  mmcblk0p21     24 MiB    A/B small image
+  mmcblk0p22     24 MiB    A/B small image
+  mmcblk0p29     2,416,384 KiB  A/B system image
+  mmcblk0p41     2,416,384 KiB  A/B system image
+  mmcblk0p36     512 MiB   A/B larger image
+  mmcblk0p37     512 MiB   A/B larger image
+  mmcblk0p48     512 MiB   A/B larger image
+  mmcblk0p49     512 MiB   A/B larger image
+  mmcblk0p54     600 MiB   snapshot/resume area
+  mmcblk0p55     250 MiB   snapshot/resume area
+  mmcblk0p58     112 MiB   database area
+  mmcblk0p59     1,000 MiB data area
+  mmcblk0p60     6.2 GB    app/media area
+
+Verified images:
+  System image:  dm-0 -> dm-1, squashfs, mounted at /
+  Fonts:         dm-2 -> dm-3, squashfs
+  otncabi:       dm-4 -> dm-5, squashfs
+  otycabi:       dm-6 -> dm-7, squashfs
+  bsppart:       dm-8 -> dm-9, squashfs, lower layer for /etc,/lib,/mnt,/usr,/var
+
+Mounts:
+  /              squashfs, read-only system image
+  /var           ext4 on mmcblk0p59, writable, about 966 MB
+  /media         ext4 on mmcblk0p60, writable, about 5.7 GB
+  /mnt/lg/db8    ext4 on mmcblk0p58
+  /mnt/lg/appstore ext4 on mmcblk0p60
+  /mnt/fonts     squashfs, read-only
+  /mnt/otncabi   squashfs, read-only
+  /mnt/otycabi   squashfs, read-only
+  /overlay/bsppart squashfs, read-only
+
+Installed apps: 118 total (116 general + 2 special-purpose)
+App types: 72 web, 29 native, 12 qml, 2 flutter, 1 unknown
+Packaged services: 23 total (19 general + 4 special-purpose)
+Service-bus names: 382 general (special components add separate entries)
+ELF inventory: 3,935 files (3,857 ARM32, 78 AArch64)
+Preloaded app IDs: 231

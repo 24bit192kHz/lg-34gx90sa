@@ -1,0 +1,117 @@
+id	folder	version	type	title	total_bytes	code_bytes	asset_bytes	file_count
+airplay	airplay	1.0.0	native	AirPlay	30647033	3640593	2268775	202
+amazon.alexa.view	amazon.alexa.view	20.10.10	web	Amazon Alexa	1477962	145014	148573	10
+amazon.alexapr	amazon.alexapr	20.10.10	web	Amazon Alexa	1351635	145080	22180	8
+com.lge.app.viewster	com.lge.app.viewster	1.0.0	web	Viewster	10884	690	10194	3
+com.palm.app.firstuse	com.palm.app.firstuse	4.0.0	web	First Use	37503166	2277888	35223154	440
+com.palm.app.settings	com.palm.app.settings	4.0.1	web	Settings	20760650	8512813	12245813	202
+com.webos.app.accessibility	com.webos.app.accessibility	1.0.0	web	Accessibility	21424881	1923684	19499173	154
+com.webos.app.acrcomponent	com.webos.app.acrcomponent	1.0.7	web	LivePlus	16090	4096	11994	4
+com.webos.app.acrhdmi1	com.webos.app.acrhdmi1	1.0.7	web	LivePlus	16068	4074	11994	4
+com.webos.app.acrhdmi2	com.webos.app.acrhdmi2	1.0.7	web	LivePlus	16068	4074	11994	4
+com.webos.app.acrhdmi3	com.webos.app.acrhdmi3	1.0.7	web	LivePlus	16068	4074	11994	4
+com.webos.app.acrhdmi4	com.webos.app.acrhdmi4	1.0.7	web	LivePlus	16068	4074	11994	4
+com.webos.app.acroverlay	com.webos.app.acroverlay	1.0.7	web	LivePlus	16071	4077	11994	4
+com.webos.app.appcasting	com.webos.app.appcasting	1.0.0	web	APP CASTING	4646780	1669606	2975147	173
+com.webos.app.assistant	com.webos.app.assistant	1.0.0	native	AI Help Desk Application	585117	451745	132930	92
+com.webos.app.beanbrowser	com.webos.app.beanbrowser	1.0.0	web	BeanBrowser	32129	714	31415	7
+com.webos.app.btspeakerapp	com.webos.app.btspeakerapp	1.0.0	web	Bluetooth Audio Playback	5516197	2307016	3207157	185
+com.webos.app.btsurroundautotuning	com.webos.app.btsurroundautotuning	1.0.0	web	Bluetooth Surround Auto Tuning	10193538	2092586	8098928	148
+com.webos.app.camera	com.webos.app.camera	2.0.0	web	Camera	16561121	2030127	14528870	169
+com.webos.app.channeledit	com.webos.app.channeledit	1.5.0	web	CHANNEL MANAGER	6437766	2855841	3579898	113
+com.webos.app.channelsetting	com.webos.app.channelsetting	1.0.0	web	Channel Tuning	22453087	13814784	8636276	184
+com.webos.app.connectionwizard	com.webos.app.connectionwizard	1.0.0	web	Universal Control Settings	8716218	2113526	6600668	157
+com.webos.app.crb	com.webos.app.crb	1.0.0	web	Connected Red Button	3020	3020	0	9
+com.webos.app.customersupport	com.webos.app.customersupport	1.0.0	web	Customer Support	20366584	1219102	19145458	107
+com.webos.app.dangbei-card	com.webos.app.dangbei-card	3.0.0	native	Search	1340688	649558	690689	101
+com.webos.app.dangbei-overlay	com.webos.app.dangbei-overlay	1.0.0	web	Dangbei Assistant	40726	19898	20828	4
+com.webos.app.dp1	com.webos.app.dp1	1.0.0	native	DisplayPort	59862	2331	57531	11
+com.webos.app.dp2	com.webos.app.dp2	1.0.0	native	DisplayPort2	61225	2332	58893	11
+com.webos.app.dvrpopup	com.webos.app.dvrpopup	1.0.0	native	DvrPopup	1070651	1024265	45939	166
+com.webos.app.externalinput.av1	com.webos.app.externalinput.av1	1.0.0	native	AV	56734	2632	54102	21
+com.webos.app.externalinput.av2	com.webos.app.externalinput.av2	1.0.0	native	AV2	56731	2629	54102	21
+com.webos.app.externalinput.component	com.webos.app.externalinput.component	1.0.0	native	Component	61826	5235	56591	66
+com.webos.app.externalinput.scart	com.webos.app.externalinput.scart	1.0.0	native	AV1	2192856	1416	117706	13
+com.webos.app.factorywin	com.webos.app.factorywin	1.0.0	native	QML Factorywin	2624580	1589521	1035059	354
+com.webos.app.familycare	com.webos.app.familycare	1.0.0	web	Family Settings	8498392	2861012	5635109	111
+com.webos.app.firstuse-overlay	com.webos.app.firstuse-overlay	4.0.0	web	First Use Overlay	6119	593	5526	2
+com.webos.app.gamehome	com.webos.app.gamehome	1.0.0	web	Games	17347418	2338272	15007122	189
+com.webos.app.gameoptimizer	com.webos.app.gameoptimizer	1.0.0	web	GameOptimizer	6540178	2212755	4325399	159
+com.webos.app.hdmi1	com.webos.app.hdmi1	1.0.0	native	HDMI1	89474	4539	84935	27
+com.webos.app.hdmi2	com.webos.app.hdmi2	1.0.0	native	HDMI2	43995	2761	41234	21
+com.webos.app.hdmi3	com.webos.app.hdmi3	1.0.0	native	HDMI3	44358	2761	41597	21
+com.webos.app.hdmi4	com.webos.app.hdmi4	1.0.0	native	HDMI4	44634	2761	41873	21
+com.webos.app.helpandtips	com.webos.app.helpandtips	1.0.0	web	Tips	7457966	1411351	6044491	132
+com.webos.app.home	com.webos.app.home	2.0.0	flutter	Home	35697433	35629	35555643	340
+com.webos.app.homeconnect	com.webos.app.homeconnect	1.0.0	web	Home Hub	18300563	5860173	12438266	1290
+com.webos.app.homeoffice	com.webos.app.homeoffice	1.0.0	web	Home Office	9470036	2796074	6671938	182
+com.webos.app.inputcommon	com.webos.app.inputcommon	1.0.0	native	InputCommon	10578075	2956676	1846641	650
+com.webos.app.installation	com.webos.app.installation	4.0.1	web	Installation	5535609	2061807	3471778	102
+com.webos.app.lgchannels	com.webos.app.lgchannels	1.0.7	web	LG Channels	202406	40627	161779	23
+com.webos.app.lifeonscreen	com.webos.app.lifeonscreen	1.0.0	web	Always Ready	102297933	6011510	96280471	678
+com.webos.app.livedmost	com.webos.app.livedmost	1.0.0	web	Live Dmost	141174	45774	95400	13
+com.webos.app.liveginga	com.webos.app.liveginga	1.0.0	native	Live Ginga App Launcher	2038341	672	0	3
+com.webos.app.livehbbtv	com.webos.app.livehbbtv	1.0.0	web	Live HbbTV	1351	1351	0	7
+com.webos.app.liveinteractivecontent	com.webos.app.liveinteractivecontent	1.0.0	web	Live Interactive Content	1537	1537	0	7
+com.webos.app.livemenu	com.webos.app.livemenu	1.0.0	native	Guide	4774000	2280825	2492810	307
+com.webos.app.livepick	com.webos.app.livepick	1.0.0	native	LivePick App	973517	696251	276824	119
+com.webos.app.livepick-full	com.webos.app.livepick-full	1.0.0	native	Who.Where.What?	825569	699716	125411	122
+com.webos.app.livetv	com.webos.app.livetv	1.0.0	native	Live TV	272322	9156	262857	119
+com.webos.app.livetvopapp	com.webos.app.livetvopapp	1.0.0	native	Live TV OpApp Mode	81944	1703	79922	19
+com.webos.app.magicnum	com.webos.app.magicnum	1.0.0	web	Magic Number	5057954	1544654	3511228	109
+com.webos.app.mediadiscovery	com.webos.app.mediadiscovery	1.0.0	web	Media Player	44489328	3554508	40931206	162
+com.webos.app.miracast	com.webos.app.miracast	1.0.0	web	Screen Share	4581988	1337281	3242683	114
+com.webos.app.multiviewsettings	com.webos.app.multiviewsettings	1.0.0	web	Multi View	5241335	1683587	3555724	118
+com.webos.app.musicrecognition	com.webos.app.musicrecognition	1.0.0	native	Music Recognition App	1953726	290066	1663218	149
+com.webos.app.notificationcenter	com.webos.app.notificationcenter	1.0.0	web	Notifications	8093034	2108664	5982346	104
+com.webos.app.onetouchsoundtuning	com.webos.app.onetouchsoundtuning	1.0.0	web	One Touch Sound Tuning	9060096	2199055	6859021	169
+com.webos.app.oobe	com.webos.app.oobe	1.0.0	web	First Use-OOBE	33711983	2843987	30865608	160
+com.webos.app.overlaymembership	com.webos.app.overlaymembership	1.1.0	web	LG Overlay Account	118375	98594	19108	17
+com.webos.app.picturewizard	com.webos.app.picturewizard	1.0.0	web	Picture Wizard	35128649	1294296	33832329	165
+com.webos.app.premium	com.webos.app.premium	1.0.23	web	Premium	792415	66054	726361	47
+com.webos.app.quickcontrol	com.webos.app.quickcontrol	1.0.0	flutter	Flutter quickcontrol app	16260222	9460	16151854	49
+com.webos.app.rdp	com.webos.app.rdp	2.0.0	native	Remote PC	43063	583	0	2
+com.webos.app.rdpgui	com.webos.app.rdpgui	1.0.0	web	Remote Desktop PC	5827166	2866534	2958608	163
+com.webos.app.recordings	com.webos.app.recordings	2.0.0	web	Recordings	8049211	3352902	4693948	188
+com.webos.app.remotecontrolguide	com.webos.app.remotecontrolguide	1.0.0	web	Learn Remote Control	4900454	1262859	3635571	177
+com.webos.app.remoteservice	com.webos.app.remoteservice	1.0.0	web	Remote Service	4883396	1868433	3012939	158
+com.webos.app.roomconnect	com.webos.app.roomconnect	1.0.0	web	Room to Room Share	8552957	5255216	3295617	205
+com.webos.app.roomconnect-full	com.webos.app.roomconnect-full	1.0.0	web	Room to Room Share	8605406	5258513	3344769	206
+com.webos.app.scheduler	com.webos.app.scheduler	1.0.0	web	TV Scheduler	8789516	2895087	5892405	176
+com.webos.app.screensaver	com.webos.app.screensaver	2.0.0	qml	Screen Saver	531239	244193	286681	108
+com.webos.app.self-diagnosis	com.webos.app.self-diagnosis	1.0.0	web	Quick Help	5759906	1739657	4016701	136
+com.webos.app.shoppinghdmi1	com.webos.app.shoppinghdmi1	1.0.0	web	Shopping Overlay App	1374	967	407	3
+com.webos.app.shoppinghdmi2	com.webos.app.shoppinghdmi2	1.0.0	web	Shopping Overlay App	1374	967	407	3
+com.webos.app.shoppinghdmi3	com.webos.app.shoppinghdmi3	1.0.0	web	Shopping Overlay App	1374	967	407	3
+com.webos.app.shoppinghdmi4	com.webos.app.shoppinghdmi4	1.0.0	web	Shopping Overlay App	1374	967	407	3
+com.webos.app.shoppingoverlay	com.webos.app.shoppingoverlay	1.0.0	web	Shopping Overlay App	1377	970	407	3
+com.webos.app.softwareupdate	com.webos.app.softwareupdate	1.0.0	web	Software Update	4395538	1390781	3003269	173
+com.webos.app.sportsteamsettings	com.webos.app.sportsteamsettings	1.0.0	web	Sports	26298763	2480736	23815663	185
+com.webos.app.store-demo	com.webos.app.store-demo	2.0.0	web	Store Demo	26249792	2933288	23314480	849
+com.webos.app.sync-demo	com.webos.app.sync-demo	1.0.0	web	Sync Demo	4701237	1616078	3083135	159
+com.webos.app.totalmusic	com.webos.app.totalmusic	1.0.0	web	Music	15875128	1666574	14206530	132
+com.webos.app.tvhotkey	com.webos.app.tvhotkey	1.0.0	native	Local Control Panel	5252386	1479246	3772775	558
+com.webos.app.tvsimpleviewer	com.webos.app.tvsimpleviewer	1.0.0	web	Viewer	84674	23436	61238	8
+com.webos.app.tvuserguide	com.webos.app.tvuserguide	2.0.0	web	User Guide	79552523	61421619	18128880	9706
+com.webos.app.usbc1	com.webos.app.usbc1	1.0.0	native	USB-C	59792	2266	57526	11
+com.webos.app.usbc2	com.webos.app.usbc2	1.0.0	native	USB-C2	64883	2272	62611	11
+com.webos.app.voice	com.webos.app.voice	3.0.0	native	Search	10349674	3555498	4147624	492
+	com.webos.app.voiceagent				11622304	153627	11468061	840
+com.webos.app.weatherlocation	com.webos.app.weatherlocation	1.0.0	web	Location Setting	5235791	2139162	3094605	162
+com.webos.app.webapphost	com.webos.app.webapphost	1.1.0	web	Web App	451251	300559	150692	11
+com.webos.exampleapp.enyoapp.epg	com.webos.exampleapp.enyoapp.epg	1.0.0	web	com.webos.exampleapp.enyoapp.epg	15694	3700	11994	3
+com.webos.exampleapp.groupowner	com.webos.exampleapp.groupowner	0.0.1	qml	com.webos.exampleapp.groupowner	13144	10928	2216	4
+com.webos.exampleapp.nav	com.webos.exampleapp.nav	0.0.1	qml	com.webos.exampleapp.nav	18096	15880	2216	4
+com.webos.exampleapp.qmlapp.client.negative.one	com.webos.exampleapp.qmlapp.client.negative.one	0.0.1	qml	com.webos.exampleapp.qmlapp.client.negative.one	12161	9945	2216	4
+com.webos.exampleapp.qmlapp.client.negative.two	com.webos.exampleapp.qmlapp.client.negative.two	0.0.1	qml	com.webos.exampleapp.qmlapp.client.negative.two	12067	9851	2216	4
+com.webos.exampleapp.qmlapp.client.positive.one	com.webos.exampleapp.qmlapp.client.positive.one	0.0.1	qml	com.webos.exampleapp.qmlapp.client.positive.one	12082	9866	2216	4
+com.webos.exampleapp.qmlapp.client.positive.two	com.webos.exampleapp.qmlapp.client.positive.two	0.0.1	qml	com.webos.exampleapp.qmlapp.client.positive.two	12439	10223	2216	4
+com.webos.exampleapp.qmlapp.discover	com.webos.exampleapp.qmlapp.discover	0.0.1	qml	com.webos.exampleapp.qmlapp.discover	6975	4759	2216	4
+com.webos.exampleapp.qmlapp.epg	com.webos.exampleapp.qmlapp.epg	0.0.1	qml	com.webos.exampleapp.qmlapp.epg	6594	4378	2216	4
+com.webos.exampleapp.qmlapp.hbbtv	com.webos.exampleapp.qmlapp.hbbtv	0.0.1	qml	com.webos.exampleapp.qmlapp.hbbtv	52929	50713	2216	5
+com.webos.exampleapp.qmlapp.livetv	com.webos.exampleapp.qmlapp.livetv	0.0.1	qml	com.webos.exampleapp.qmlapp.livetv	56866	54650	2216	5
+com.webos.exampleapp.qmlapp.search	com.webos.exampleapp.qmlapp.search	0.0.1	qml	com.webos.exampleapp.qmlapp.search	6656	4440	2216	4
+com.webos.exampleapp.systemui	com.webos.exampleapp.systemui	1.0.0	native	System UI Example	4574	884	3690	5
+com.webos.service.billing.app	com.webos.service.billing.app	1.0.0	web	Billing service launcher	4629	1412	3217	3
+com.webos.service.homeconnect.app	com.webos.service.homeconnect.app	1.0.0	web	Home Dashboard service launcher	4644	1427	3217	3
+yandex.alice	yandex.alice	1.0.0	web	Yadex Alice	2665	2527	138	5

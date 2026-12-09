@@ -1,0 +1,8 @@
+component	kind	version	role
+com.webos.app.voiceweb	app	1.0.0	system overlay app
+org.webosbrew.hbchannel	app	0.8.0	Homebrew Channel
+com.webos.service.secondscreen.gateway	service	0.2.0	second-screen protocol gateway
+jsservicelauncher	service		service bootstrap support
+com.webos.service.jsserver	service		shared JavaScript service host
+org.webosbrew.hbchannel.service	service		Homebrew Channel root service
+com.palm.service.devmode	service	1.0.0	developer mode

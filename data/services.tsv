@@ -1,0 +1,24 @@
+name	package_name	file_count	total_bytes
+com.webos.app.igallery.preview	com.webos.app.igallery.preview	2	36810
+com.webos.service.apiadapter	com.webos.service.apiadaptor	86	587083
+com.webos.service.apiadapter.pub	com.webos.service.apiadapter.pub	51	373827
+com.webos.service.assetmanager	com.webos.assetmanager	56	191318
+com.webos.service.billing	com.webos.service.billing	14	53643
+com.webos.service.dial	com.webos.service.dial	11	84763
+com.webos.service.dial.ssdpmanager	com.webos.service.dial.ssdpmanager	2	6274
+com.webos.service.familycare	com.webos.service.familycare	2	29989
+com.webos.service.firstuse	com.webos.service.firstuse	56	74420
+com.webos.service.google.signin	com.webos.service.google.signin	408	2508149
+com.webos.service.hbbtv.serviceendpoints	com.webos.service.hbbtv.serviceendpoints	60	457021
+com.webos.service.homeconnect	com.webos.service.homeconnect	1238	4812426
+com.webos.service.iotclient		1	865828
+com.webos.service.magicnum	com.webos.service.magicnum	2	13082
+com.webos.service.matter		1	4526188
+com.webos.service.settingsui	com.webos.service.settingsui	1263	1892387
+com.webos.service.sportsalert	com.webos.service.sportsalert	24	6766949
+com.webos.service.ssg.ssdpmanager	com.webos.service.ssg.ssdpmanager	45	365591
+com.webos.service.tvstorepolicy	com.webos.service.tvstorepolicy	57	209906
+com.palm.service.devmode	com.palm.service.devmode	13	8427
+com.webos.service.secondscreen.gateway	com.webos.service.secondscreen.gateway	218	800349
+jsservicelauncher	jsservicelauncher	5	9602
+org.webosbrew.hbchannel.service	org.webosbrew.hbchannel.service	16	1884966
