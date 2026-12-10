@@ -30,8 +30,10 @@ is not a modification guide.
 - **Privilege boundaries:** a privileged service loader and the second-screen
   protocol form the main boundary (summarized in section 8).
 - **Current state:** Homebrew Channel 0.8.0, root service, key-based remote
-  shell on 22, telnet disabled, Quick Start+ on, LG update and ad/telemetry
-  domains blocked, DLNA renderer/AirPlay/Miracast masked at boot.
+  shell on 22, telnet disabled, Quick Start+ on, Wake-on-WLAN on, LG update,
+  ad, ACR, telemetry and ThinQ domains blocked (~490 hosts), ACR/LivePick/
+  nudge/rdxd/uploadd/sportsalarm stopped and DLNA renderer/AirPlay/Miracast
+  masked at boot.
 
 ---
 
@@ -494,7 +496,9 @@ The device currently has the following add-on state:
 | Startup script | `/var/lib/webosbrew/startup.sh` present |
 | Quick Start+ | on |
 | Update blocking | on; LG update domains blocked in `/etc/hosts`, `softwareUpdateEnable` off |
-| Ad/telemetry blocking | LG ad and telemetry domains blocked in `/etc/hosts` (boot hook) |
+| Ad/ACR/telemetry blocking | ~490 LG ad, ACR (Alphonso), telemetry, ThinQ and update hosts blocked in `/etc/hosts` (boot hook); LG clock (SDP) and connectivity-check hosts left open |
+| ACR and related daemons | `acr2`, `livepick`, `livepickfull`, `nudge`, `rdxd`, `uploadd`, `sportsalarm` stopped at boot (runtime only); `admanager` and voice services left running because other services query them |
+| Wake-on-WLAN | on (`wolwowlOnOff`); the Wi-Fi chip wakes the device on a magic packet from standby |
 | DLNA renderer, AirPlay, Miracast | masked at boot (runtime mask, boot hook) |
 | Wi-Fi | boot hook reconnects the saved network (connman does not auto-connect after boot) |
 | Remote shell 22 | Dropbear, key-only, root access |
@@ -550,8 +554,13 @@ configuration, not the base system image.
 
 - The map is a snapshot of one unit on webOS 9.1.1. Other firmware, regions,
   and app sets may differ.
-- The device's shipped files and configuration were reviewed; no live
-  instrumentation or runtime tracing was used.
+- The device's shipped files and configuration were reviewed. Runtime checks
+  were limited to process lists, listening sockets and a LAN packet capture of
+  the device's own traffic; no on-device tracing was used.
+- On stock firmware with Quick Start+, `acr2` (Alphonso ACR), `admanager`,
+  `nudge`, `rdxd`, `uploadd`, `sportsalarm` and the voice services were all
+  running, even with Live Plus off. Hosts-file blocking does not cover
+  subdomains, so each looked-up hostname must be listed.
 - Store-installed apps in the encrypted app area were not inspected.
 - The Chromium engine (`libcbe.so`) and the full WebAppMgr internals were not
   reviewed in detail; the launcher and runtime configuration are documented.
